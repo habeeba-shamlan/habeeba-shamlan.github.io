@@ -32,7 +32,7 @@
   if (C.whatsapp) {
     var w = document.createElement('a');
     w.className = 'btn alt'; w.target = '_blank'; w.rel = 'noopener';
-    w.href = 'https://wa.me/' + C.whatsapp + '?text=' + encodeURIComponent('Assalamu alaikum, I will, in sha Allah, attend the Nikah of Habeeba T.P & Muhammed Shamlan on ' + dn + ' ' + mo + ' ' + yr + '.');
+    w.href = 'https://wa.me/' + C.whatsapp + '?text=' + encodeURIComponent('Assalamu alaikum, I will, in sha Allah, attend the Nikah of Muhammed Shamlan & Habeeba T.P on ' + dn + ' ' + mo + ' ' + yr + '.');
     w.textContent = 'Confirm on WhatsApp';
     contact.appendChild(w);
   }
@@ -170,7 +170,7 @@
     var ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Nikkah Invitation//EN', 'BEGIN:VEVENT',
       'UID:' + start.getTime() + '@nikkah-invitation', 'DTSTAMP:' + f(new Date()),
       'DTSTART:' + f(start),
-      'SUMMARY:Nikah of Habeeba T.P & Muhammed Shamlan', 'LOCATION:' + loc,
+      'SUMMARY:Nikah of Muhammed Shamlan & Habeeba T.P', 'LOCATION:' + loc,
       'DESCRIPTION:Nikah invitation', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
     var a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
@@ -230,7 +230,7 @@
   /* ---------- share ---------- */
   $('#shareBtn').addEventListener('click', function () {
     var data = {
-      title: 'Nikkah invitation · Habeeba T.P & Muhammed Shamlan',
+      title: 'Nikkah invitation · Muhammed Shamlan & Habeeba T.P',
       text: 'You are warmly invited to the Nikkah on ' + dn + ' ' + mo + ' ' + yr + ', in sha Allah.',
       url: location.href
     };
